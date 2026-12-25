@@ -1,0 +1,104 @@
+# 🐍 Python Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🤖 Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 📦 Package-related
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.manifest
+*.spec
+*.pkl
+
+# 🔧 Python Tools / Caches
+.Python
+.cache
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+
+# 📄 Logs & Temp
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 🧪 Testing
+.tox/
+.nox/
+.hypothesis/
+
+# 📝 Editors / IDEs
+.idea/
+.vscode/
+.spyderproject
+.spyproject
+.ropeproject
+
+# 🔗 pyenv, poetry, pdm, pixi
+.python-version
+poetry.lock
+pdm.lock
+.pdm-python
+.pdm-build/
+.pixi
+pixi.lock
+
+# 📚 Docs
+docs/_build/
+site/
+
+# 🧪 Jupyter Notebooks
+.ipynb_checkpoints
+
+# 🗃️ Others
+.DS_Store
+.pypirc
+.cursorignore
+.cursorindexingignore
+.ruff_cache/
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+
+# ⚙️ DB / Django / Flask / Scrapy
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+instance/
+.webassets-cache
+.scrapy/
+
+# 🕒 Celery
+celerybeat-schedule
+celerybeat.pid
+
+# 🔢 C extensions
+*.so
+
+# 🧪 Cython
+cython_debug/
+
+# 🧬 SageMath
+*.sage.py
+
+# 🧠 Abstra
+.abstra/
